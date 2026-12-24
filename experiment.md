@@ -11,7 +11,7 @@
 ## Part 1: Observed Values (from `python benchmark.py`) — 1 Point
 
 <!-- Do NOT rename the keys on the left of '='; replace TODO with exact values -->
-- `bad_fibonacci_calls` = 35,421
+- `bad_fibonacci_calls` = 57313
 - `good_fibonacci_calls` = 22
 - `linear_sum_max_depth` = 513
 - `binary_sum_max_depth` = 10
@@ -29,7 +29,7 @@ Using your personalized `n_fib` and `n_sum` printed by `python benchmark.py`, pr
 4. **`predict_binary_sum_calls_2n`**: Total recursive calls of `binary_sum` if list length doubles from `n_sum` to `2 * n_sum` *(Hint: $2m - 1$ for length $m$)*
 
 <!-- Do NOT rename the keys on the left of '='; replace TODO with exact integers -->
-- `predict_bad_fib_plus2` = TODO
-- `predict_linear_sum_depth_2n` = TODO
-- `predict_binary_sum_depth_2n` = TODO
-- `predict_binary_sum_calls_2n` = TODO
+- `predict_bad_fib_plus2` = 150049
+- `predict_linear_sum_depth_2n` = 1025
+- `predict_binary_sum_depth_2n` = 11
+- `predict_binary_sum_calls_2n` = 2047
